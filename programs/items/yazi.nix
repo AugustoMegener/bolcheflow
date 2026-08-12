@@ -24,7 +24,7 @@
       opener = {
         edit = [
           {
-            run = "yaziEdit $@";
+            run = "yazi-edit $@";
             block = true;
           }
         ];
