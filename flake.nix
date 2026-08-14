@@ -3,7 +3,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     home-manager.url = "github:nix-community/home-manager/master";
 
-    bolchevim.url = "github:AugustoMegener/bolchevim"; 
+
   };
   outputs =
     inputs@{ home-manager, nixpkgs, bolchevim, ... }:
