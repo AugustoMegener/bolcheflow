@@ -19,11 +19,11 @@ if [ "$MODE" = "switch" ] && [ -z "$MSG" ]; then
     exit 1
 fi
 
-cd ~/System/ || exit 1
+cd ~/etc/nixos || exit 1
 
 git add .
 
-sudo nixos-rebuild "$MODE" --flake ~/System#PrimaryOS
+nixos-rebuild "$MODE" --flake /etc/nixos#PrimaryOS
 
 if [ $? -eq 0 ] && [ "$MODE" = "switch" ]; then
   git commit -m "$MSG" && git push

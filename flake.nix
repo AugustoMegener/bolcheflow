@@ -6,7 +6,7 @@
 
   };
   outputs =
-    inputs@{ home-manager, nixpkgs, bolchevim, ... }:
+    inputs@{ home-manager, nixpkgs, ... }:
     let
       systems = [
         "x86_64-linux"
